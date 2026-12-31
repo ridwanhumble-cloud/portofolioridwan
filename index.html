@@ -357,6 +357,26 @@ main .w-8.h-8.rounded-lg,main .w-10.h-10.rounded-xl,main .w-9.h-9.rounded-xl{dis
 @media(min-width:1024px){#cv-pengalaman ul.collapsible{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;align-items:start}
 #cv-pengalaman ul.collapsible>li{margin:0!important}}
 </style>
+<style id="v6">
+.hero-icons .ico{width:46px;height:46px;font-size:20px;background:#fff;border-color:#fff;color:#17130F}
+.hero-icons .ico:hover{background:#17130F;border-color:#17130F;color:#fff}
+</style>
+<style id="v7">
+/* teks di latar gelap harus terang */
+footer .text-slate-400,footer .text-slate-500,.bg-navy-900 .text-slate-400,.bg-navy-900 .text-slate-500,.bg-navy-950 .text-slate-400,.bg-navy-950 .text-slate-500{color:#C9C4BE!important}
+</style>
+<style id="v8">
+/* kontras teks oranye */
+#topbar .tab-btn[aria-selected="true"]{color:#17130F!important}
+#topbar .tab-btn[aria-selected="true"] *{color:#17130F}
+#topbar .tab-btn[aria-selected="true"] .tb-badge{color:#111}
+.crumb a,.text-emerald-600{color:#B83D00!important}
+.bg-emerald-600{background-color:#B83D00!important}.hover\:bg-emerald-700:hover{background-color:#993300!important}
+.bg-navy-900 .text-gold-500,.bg-navy-950 .text-gold-500{color:#FF7A3D!important}
+a.bg-gold-600,button.bg-gold-600{background-color:#B83D00!important}a.bg-gold-600:hover,button.bg-gold-600:hover{background-color:#993300!important}
+.bg-white\/10.text-gold-500{color:#FFA270!important}
+input::placeholder,textarea::placeholder{color:#6B6560!important;opacity:1}
+</style>
 </head>
 <body class="bg-[#F8FAFC] text-[#334155] antialiased selection:bg-blue-600 selection:text-white overflow-x-hidden">
 
@@ -2278,7 +2298,7 @@ function toggleMore(btn) {
     const t = btn.previousElementSibling; const open = t.classList.toggle('show-all');
     const n = btn.dataset.n; const label = btn.querySelector('span');
     label.textContent = open ? 'Tampilkan lebih sedikit' : (n ? `Lihat selengkapnya (${n} tugas lagi)` : 'Lihat selengkapnya');
-    btn.querySelector('i').style.transform = open ? 'rotate(180deg)' : '';
+    btn.querySelector('i, svg').style.transform = open ? 'rotate(180deg)' : '';
 }
 function toggleAllDetails() {
     const on = document.body.classList.toggle('cv-expanded');
